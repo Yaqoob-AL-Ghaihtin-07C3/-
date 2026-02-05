@@ -32,7 +32,7 @@ const env = {
   appSlug: "smart_school_app",
   // S3 URL of the app logo - set this to the URL returned by generate_image when creating custom logo
   // Leave empty to use the default icon from assets/images/icon.png
-  logoUrl: "",
+  logoUrl: "https://private-us-east-1.manuscdn.com/sessionFile/HvYwoNPnP2hLiYyrqL5gBt/sandbox/k2sVsBjppetm0UpJ9DKAId-img-1_1770301879000_na1fn_aWNvbg.png",
   scheme: schemeFromBundleId,
   iosBundleId: bundleId,
   androidPackage: bundleId,
@@ -42,6 +42,7 @@ const config: ExpoConfig = {
   name: env.appName,
   slug: env.appSlug,
   version: "1.0.0",
+  description: "تطبيق متكامل لإدارة المدرسة بكفاءة عالية",
   orientation: "portrait",
   icon: "./assets/images/icon.png",
   scheme: env.scheme,
